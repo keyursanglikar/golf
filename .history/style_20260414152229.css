@@ -1,0 +1,34 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'monsterrat';
+    color:#fff;
+}
+
+
+html,body{
+    height:100%;
+    width:100%;
+}
+
+#nav{
+    height:150px;
+    width:100%;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0 150px;
+    justify-content: flex-start;
+}
+
+#nav img{
+    height: 75px;
+}
+
+
+#nav h4{
+    text-transform: uppercase;
+    font-weight: 500;
+}

@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'monsterrat';
+    color:#fff;
+}
+
+
+html,body{
+    height:100%;
+    width:100%;
+    font-family:'monsterrat';
+}
+
+#nav{
+    height:150px;
+    width:100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0 150px;
+    justify-content: flex-start;
+    z-index:99;
+}
+
+#nav img{
+    height: 75px;
+}
+
+
+#nav h4{
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+video{
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+    position: fixed;
+}
+
+#main {
+        position: relative;
+background-color: rgba(0, 0,0, 0.37);
+}
+
+#page1{
+    height:100vh;
+    width:100%;
+    /* background-color: red; */
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#page1 h1{
+font-weight: 800;
+font-size: 140px;
+
+}
+
+#page h2{
+    font
+}
